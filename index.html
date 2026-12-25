@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raghu Pranav Kunapareddy — About Me</title>
+  <meta name="description" content="Personal webpage of Raghu Pranav Kunapareddy — software engineering, systems thinking, selected projects, and contact links.">
+  <meta name="author" content="Raghu Pranav Kunapareddy">
+  <link rel="canonical" href="https://raghupranav.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Raghu Pranav Kunapareddy — About Me">
+  <meta property="og:description" content="Building thoughtful software, exploring systems, and crafting work with clarity and care.">
+  <meta property="og:url" content="https://raghupranav.github.io/">
+  <meta property="og:image" content="https://raghupranav.github.io/assets/editorial-studio.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Prevent theme flash before paint -->
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('rpk-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = stored || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link" aria-label="Raghu Pranav Kunapareddy — Home">
+        <span>Raghu Pranav</span>
+        <span class="brand-mark" aria-hidden="true"></span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <a href="#about" class="nav-link is-active" data-nav="about">About</a>
+          <a href="#experience" class="nav-link" data-nav="experience">Experience</a>
+          <a href="#focus" class="nav-link" data-nav="focus">Focus</a>
+          <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+          <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn theme-toggle"
+            id="theme-toggle"
+            aria-label="Switch color theme"
+            aria-pressed="false"
+            title="Toggle light or dark theme"
+          >
+            <!-- Sun (shown in dark mode) -->
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <!-- Moon (shown in light mode) -->
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="site-nav"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ================================================================
+         Hero / Bio & Introduction
+         Customize: Update the headline note, bio paragraphs, and metadata strip.
+         ================================================================ -->
+    <section class="hero" id="about" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy reveal is-visible">
+            <div class="eyebrow">About</div>
+            <h1 class="hero-title" id="hero-heading">
+              Raghu Pranav<br>
+              <em>Kunapareddy</em>
+            </h1>
+            <p class="hero-lead">
+              Building thoughtful software, exploring resilient systems, and crafting digital tools with quiet clarity.
+            </p>
+            <p class="hero-bio">
+              Welcome to my corner of the web. I care about clear engineering, readable interfaces, and the small details that turn complex technical ideas into calm, dependable products. Here you will find my background, the areas I focus on, and selected work I am building and sharing on GitHub.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn-primary" id="hero-projects-cta">
+                <span>Explore Selected Work</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"></path>
+                </svg>
+              </a>
+              <a href="#contact" class="btn-text" id="hero-contact-cta">Get in touch</a>
+            </div>
+          </div>
+
+          <figure class="hero-figure reveal is-visible">
+            <div class="hero-image-frame">
+              <img
+                src="assets/editorial-studio.jpg"
+                alt="Warm sunlit travertine desk surface with handmade cotton paper, matte terracotta vessel, and brushed bronze pen"
+                width="1024"
+                height="768"
+                loading="eager"
+              >
+            </div>
+            <figcaption class="hero-caption">
+              <span>Clarity in craft, structure in code.</span>
+              <span class="caption-index">Fig. 01</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Customize: Update your location, current focus, and status -->
+        <dl class="meta-strip reveal" aria-label="Quick profile details">
+          <div class="meta-item">
+            <dt class="meta-label">GitHub</dt>
+            <dd class="meta-value">
+              <a href="https://github.com/raghupranav" target="_blank" rel="noopener noreferrer">@raghupranav</a>
+            </dd>
+          </div>
+          <div class="meta-item">
+            <dt class="meta-label">Focus</dt>
+            <dd class="meta-value">Software Engineering &amp; Web</dd>
+          </div>
+          <div class="meta-item">
+            <dt class="meta-label">Approach</dt>
+            <dd class="meta-value">Minimal, reliable, human-first</dd>
+          </div>
+          <div class="meta-item">
+            <dt class="meta-label">Collaboration</dt>
+            <dd class="meta-value">Open to thoughtful conversations</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         01 — Experience & Education
+         Customize: Replace with your roles, organizations, degrees, and dates.
+         ================================================================ -->
+    <section class="editorial-section" id="experience" aria-labelledby="experience-heading">
+      <div class="container section-grid">
+        <aside class="section-aside reveal">
+          <span class="section-index">01 / Background</span>
+          <h2 class="section-heading" id="experience-heading">Experience &amp; Education</h2>
+          <p class="section-summary">
+            A concise overview of my engineering journey, academic foundations, and ongoing independent work.
+          </p>
+        </aside>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-period">Present</div>
+            <div class="timeline-body">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Software Engineering &amp; Independent Projects</h3>
+                <span class="timeline-org">Open Source &amp; Personal Studio</span>
+              </div>
+              <p class="timeline-desc">
+                Designing and shipping web applications, developer utilities, and practical software experiments with an emphasis on clean architecture, maintainability, and fast user experiences.
+              </p>
+              <ul class="timeline-highlights">
+                <li>End-to-end product engineering</li>
+                <li>Accessible web interfaces</li>
+                <li>Automated workflows &amp; documentation</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-period">Experience</div>
+            <div class="timeline-body">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Collaborative Engineering &amp; Problem Solving</h3>
+                <span class="timeline-org">Team &amp; Applied Systems</span>
+              </div>
+              <p class="timeline-desc">
+                Working across backend services, data pipelines, and front-end experiences—bridging technical design with user needs to deliver dependable features from initial specification through release.
+              </p>
+              <ul class="timeline-highlights">
+                <li>System design &amp; API integration</li>
+                <li>Code reviews &amp; testing discipline</li>
+                <li>Iterative performance tuning</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-period">Education</div>
+            <div class="timeline-body">
+              <div class="timeline-header">
+                <h3 class="timeline-role">Computer Science &amp; Engineering Foundations</h3>
+                <span class="timeline-org">Academic Studies</span>
+              </div>
+              <p class="timeline-desc">
+                Grounded in core computer science principles including algorithms, data structures, operating systems, databases, and software engineering methodology.
+              </p>
+              <ul class="timeline-highlights">
+                <li>Algorithms &amp; data structures</li>
+                <li>Distributed &amp; web systems</li>
+                <li>Human-centered software design</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         02 — Skills & Focus Areas
+         Customize: Tailor languages, tools, and focus domains to match your stack.
+         ================================================================ -->
+    <section class="editorial-section" id="focus" aria-labelledby="focus-heading">
+      <div class="container section-grid">
+        <aside class="section-aside reveal">
+          <span class="section-index">02 / Capabilities</span>
+          <h2 class="section-heading" id="focus-heading">Skills &amp; Focus Areas</h2>
+          <p class="section-summary">
+            Tools and disciplines I rely on to take ideas from early sketch to durable production code.
+          </p>
+        </aside>
+
+        <div class="focus-grid">
+          <article class="focus-column reveal">
+            <span class="focus-number">I.</span>
+            <h3 class="focus-title">Languages &amp; Core Logic</h3>
+            <p class="focus-copy">
+              Writing clear, testable code with strong fundamentals in data modeling and algorithmic reasoning.
+            </p>
+            <ul class="focus-list">
+              <li>Python <span>Backend &amp; Scripting</span></li>
+              <li>JavaScript / TypeScript <span>Full-Stack</span></li>
+              <li>SQL <span>Relational Data</span></li>
+              <li>Shell &amp; CLI Tooling <span>Automation</span></li>
+            </ul>
+          </article>
+
+          <article class="focus-column reveal">
+            <span class="focus-number">II.</span>
+            <h3 class="focus-title">Web &amp; Interface Craft</h3>
+            <p class="focus-copy">
+              Crafting responsive, accessible pages that prioritize typography, speed, and intuitive reading flow.
+            </p>
+            <ul class="focus-list">
+              <li>Semantic HTML5 <span>Structure &amp; SEO</span></li>
+              <li>Modern CSS <span>Design Systems</span></li>
+              <li>Web Accessibility <span>WCAG Standards</span></li>
+              <li>Responsive Layout <span>Mobile to Desktop</span></li>
+            </ul>
+          </article>
+
+          <article class="focus-column reveal">
+            <span class="focus-number">III.</span>
+            <h3 class="focus-title">Systems &amp; Workflow</h3>
+            <p class="focus-copy">
+              Building repeatable engineering pipelines and keeping repositories clean, observable, and easy to evolve.
+            </p>
+            <ul class="focus-list">
+              <li>Git &amp; GitHub <span>Version Control</span></li>
+              <li>REST APIs <span>Service Design</span></li>
+              <li>CI/CD &amp; Pages <span>Deployment</span></li>
+              <li>Testing &amp; Debugging <span>Reliability</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         03 — Featured Projects
+         Customize: Update project titles, descriptions, categories, and links.
+         Note: Additional public GitHub repos automatically load below when published.
+         ================================================================ -->
+    <section class="editorial-section" id="projects" aria-labelledby="projects-heading">
+      <div class="container section-grid">
+        <aside class="section-aside reveal">
+          <span class="section-index">03 / Selected Work</span>
+          <h2 class="section-heading" id="projects-heading">Featured Projects</h2>
+          <p class="section-summary">
+            A curated collection of builds, experiments, and open-source work hosted on GitHub.
+          </p>
+        </aside>
+
+        <div class="projects-content">
+          <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" id="filter-all" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" id="filter-web" data-filter="web" aria-pressed="false">Web</button>
+            <button type="button" class="filter-btn" id="filter-systems" data-filter="systems" aria-pressed="false">Systems</button>
+            <button type="button" class="filter-btn" id="filter-open-source" data-filter="open-source" aria-pressed="false">Open Source</button>
+          </div>
+
+          <div class="project-list" id="project-list">
+            <article class="project-card reveal" data-category="web open-source">
+              <span class="project-num">01</span>
+              <div class="project-body">
+                <h3 class="project-title">raghupranav.github.io</h3>
+                <p class="project-desc">
+                  This personal editorial site—handcrafted in semantic HTML, modern CSS custom properties, and lightweight vanilla JavaScript with zero build overhead and native dark/light theme support.
+                </p>
+                <div class="project-meta">
+                  <span>HTML &amp; CSS</span>
+                  <span>Vanilla JS</span>
+                  <span>GitHub Pages</span>
+                </div>
+              </div>
+              <a
+                href="https://github.com/raghupranav/raghupranav.github.io"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                id="project-link-site"
+              >
+                <span>Source</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8"></path>
+                </svg>
+              </a>
+            </article>
+
+            <article class="project-card reveal" data-category="systems">
+              <span class="project-num">02</span>
+              <div class="project-body">
+                <h3 class="project-title">Systems &amp; Automation Workbench</h3>
+                <p class="project-desc">
+                  Modular scripts, API integrations, and developer workflow tools focused on turning repetitive engineering tasks into reliable, well-documented command-line utilities.
+                </p>
+                <div class="project-meta">
+                  <span>Python</span>
+                  <span>CLI Design</span>
+                  <span>Automation</span>
+                </div>
+              </div>
+              <a
+                href="https://github.com/raghupranav"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                id="project-link-systems"
+              >
+                <span>GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8"></path>
+                </svg>
+              </a>
+            </article>
+
+            <article class="project-card reveal" data-category="web systems">
+              <span class="project-num">03</span>
+              <div class="project-body">
+                <h3 class="project-title">Interactive Web Experiments</h3>
+                <p class="project-desc">
+                  Focused explorations in typography, responsive interaction design, and browser-native APIs—testing how thoughtful restraint can make web tools feel faster and calmer to use.
+                </p>
+                <div class="project-meta">
+                  <span>Web Standards</span>
+                  <span>UI Architecture</span>
+                  <span>Performance</span>
+                </div>
+              </div>
+              <a
+                href="https://github.com/raghupranav"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                id="project-link-web"
+              >
+                <span>GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8"></path>
+                </svg>
+              </a>
+            </article>
+          </div>
+
+          <!-- Automatically populated when additional public repositories are added on GitHub -->
+          <div class="github-feed" id="github-feed" hidden>
+            <p class="github-feed-label">Recent Public Repositories on GitHub</p>
+            <div class="project-list" id="github-repo-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         04 — Contact & Social Links
+         Customize: Add your preferred email address, LinkedIn, or X/Twitter URL.
+         ================================================================ -->
+    <section class="editorial-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container section-grid">
+        <aside class="section-aside reveal">
+          <span class="section-index">04 / Connect</span>
+          <h2 class="section-heading" id="contact-heading">Contact &amp; Links</h2>
+          <p class="section-summary">
+            Always glad to connect over engineering ideas, collaborations, or a good conversation.
+          </p>
+        </aside>
+
+        <div class="contact-panel reveal">
+          <p class="contact-lead">
+            Have a project in mind, or just want to say hello? <em>Reach out anytime.</em>
+          </p>
+
+          <div class="contact-links">
+            <a
+              href="https://github.com/raghupranav"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-row"
+              id="contact-github"
+            >
+              <div class="contact-row-text">
+                <span class="contact-row-label">GitHub</span>
+                <span class="contact-row-value">github.com/raghupranav</span>
+              </div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"></path>
+              </svg>
+            </a>
+
+            <button
+              type="button"
+              class="contact-row"
+              id="copy-site-url"
+              data-copy="https://raghupranav.github.io"
+              aria-label="Copy website link to clipboard"
+            >
+              <div class="contact-row-text">
+                <span class="contact-row-label">
+                  Website <span class="copy-feedback" id="copy-feedback" aria-live="polite">Copied</span>
+                </span>
+                <span class="contact-row-value">raghupranav.github.io</span>
+              </div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+
+            <!-- Customize: Replace href with your LinkedIn profile URL -->
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-row"
+              id="contact-linkedin"
+            >
+              <div class="contact-row-text">
+                <span class="contact-row-label">LinkedIn</span>
+                <span class="contact-row-value">Raghu Pranav Kunapareddy</span>
+              </div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"></path>
+              </svg>
+            </a>
+
+            <!-- Customize: Replace href with mailto:you@example.com -->
+            <a
+              href="https://github.com/raghupranav"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-row"
+              id="contact-email"
+            >
+              <div class="contact-row-text">
+                <span class="contact-row-label">Say Hello</span>
+                <span class="contact-row-value">Connect via GitHub Profile</span>
+              </div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-colophon">
+        <span>&copy; <span id="current-year">2026</span> Raghu Pranav Kunapareddy</span>
+        <span aria-hidden="true">&middot;</span>
+        <span>Hosted on GitHub Pages</span>
+      </div>
+      <a href="#top" class="back-to-top" id="back-to-top">
+        <span>Back to top</span>
+        <span aria-hidden="true">&uarr;</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
