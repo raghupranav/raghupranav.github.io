@@ -5,56 +5,23 @@
 (function () {
   'use strict';
 
-  const STORAGE_KEY = 'rpk-theme';
   const GITHUB_USERNAME = 'raghupranav';
   const root = document.documentElement;
 
   /* ------------------------------------------------------------------------
-     1. Light / Dark Theme Toggle
+     1. Theme follows the system light / dark preference (live updates)
      ------------------------------------------------------------------------ */
-  const themeToggle = document.getElementById('theme-toggle');
-
-  function applyTheme(theme, persist) {
-    root.setAttribute('data-theme', theme);
-    if (themeToggle) {
-      const isDark = theme === 'dark';
-      themeToggle.setAttribute('aria-pressed', String(isDark));
-      themeToggle.setAttribute(
-        'aria-label',
-        isDark ? 'Switch to light theme' : 'Switch to dark theme'
-      );
-    }
-    if (persist) {
-      try {
-        localStorage.setItem(STORAGE_KEY, theme);
-      } catch (err) {
-        // Ignore storage errors in restricted environments
-      }
-    }
-  }
-
-  // Sync initial button state with the theme hydrated in <head>
-  applyTheme(root.getAttribute('data-theme') || 'light', false);
-
-  if (themeToggle) {
-    themeToggle.addEventListener('click', function () {
-      const current = root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-      applyTheme(current === 'dark' ? 'light' : 'dark', true);
-    });
-  }
-
-  // Respect system preference changes if user hasn't chosen manually
   if (window.matchMedia) {
     const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-    mediaQuery.addEventListener('change', function (event) {
-      try {
-        if (!localStorage.getItem(STORAGE_KEY)) {
-          applyTheme(event.matches ? 'dark' : 'light', false);
-        }
-      } catch (err) {
-        applyTheme(event.matches ? 'dark' : 'light', false);
-      }
-    });
+    const sync = function (matches) {
+      root.setAttribute('data-theme', matches ? 'dark' : 'light');
+    };
+    sync(mediaQuery.matches);
+    if (mediaQuery.addEventListener) {
+      mediaQuery.addEventListener('change', function (e) { sync(e.matches); });
+    } else if (mediaQuery.addListener) {
+      mediaQuery.addListener(function (e) { sync(e.matches); });
+    }
   }
 
   /* ------------------------------------------------------------------------
